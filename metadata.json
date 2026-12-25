@@ -1,0 +1,8 @@
+{
+  "name": "THEO2",
+  "description": "Plateforme multijoueur temps réel de mini-jeux d\u0027ambiance entre amis : Le Faux Artiste, Le Spectre et Méga Bourse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
